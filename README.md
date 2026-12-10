@@ -58,3 +58,7 @@ For technical architecture and privacy boundaries, see [docs/features.md](docs/f
 - **Issue Tracker:** Report verified issues and feature requests using our [GitHub Issues](../../issues).
 
 Copyright (c) J.E. Herizon LLC. All rights reserved.
+
+---
+
+**More from JE Horizon:** [jehorizon.com](https://jehorizon.com) · [Hugging Face (`tjarvis91`)](https://huggingface.co/tjarvis91)
