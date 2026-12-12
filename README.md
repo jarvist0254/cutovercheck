@@ -62,3 +62,19 @@ Copyright (c) J.E. Herizon LLC. All rights reserved.
 ---
 
 **More from JE Horizon:** [jehorizon.com](https://jehorizon.com) · [Hugging Face (`tjarvis91`)](https://huggingface.co/tjarvis91)
+
+## Attribution
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Credit applies to this public product documentation. See the repository license for applicable terms.
+
+```bibtex
+@misc{jarvis2026cutovercheck,
+  author = {Jarvis, Thomas D.},
+  title = {{CutoverCheck by JE Horizon}},
+  organization = {JE Horizon LLC},
+  year = {2026},
+  url = {https://github.com/jarvist0254/cutovercheck}
+}
+```
